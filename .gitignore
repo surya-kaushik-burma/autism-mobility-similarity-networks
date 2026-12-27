@@ -1,0 +1,27 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+
+# Research data and local outputs (never commit without clearance)
+data/
+datasets/
+raw_data/
+processed_data/
+private/
+results/
+outputs/
+checkpoints/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
+*.npy
+*.npz
